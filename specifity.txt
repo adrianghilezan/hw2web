@@ -1,0 +1,12 @@
+Question 1
+Paragraph A receives color, font-size, font-family, line-height, and padding from the 'p' element selector.
+Paragraph B receives the same base properties, but color, font-size, font-family, and padding are overwritten by the '.info' class selector. It also gains background-color and border-left from '.info'.
+Paragraph C receives base properties from 'p', but color, font-size, font-family, and padding are overwritten by the '#warning' id selector. It also gains font-style, text-transform, letter-spacing, border, and background-color.
+Paragraph D matches 'p', '.info', '#warning', and '#warning.info'.
+
+Question 2
+For color, the browser uses darkorange because '#warning.info' has the highest specificity (one ID and one class). 
+For font-family, the browser uses 'Courier New', monospace because the '#warning' ID selector has a higher specificity than the '.info' class selector, and '#warning.info' does not specify a font-family.
+
+Question 3
+When adding an internal CSS rule in the head after the external stylesheet link, the internal rule overrides the external rule. Since both an external stylesheet and internal style tag use the same element selector (h1) with equal specificity, the browser applies the one that appears last in the document.

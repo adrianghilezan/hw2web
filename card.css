@@ -1,0 +1,86 @@
+/* card.css */
+
+/* Keep the body styling natural so navigation and footer behave correctly */
+body {
+    background-color: #fddbff; /* Matches your main light-purple theme */
+}
+
+/* Flexbox wrapper designed specifically to center the card on the screen */
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh; /* Centers the card vertically below the navbar */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Your original beautiful card styles */
+.card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 320px;
+    box-sizing: border-box;
+}
+
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 3px solid #4b0082;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.name { 
+    font-size: 1.5rem; 
+    color: #222;
+    margin: 10px 0 5px 0;
+}
+
+.title {
+    color: #555;
+    margin: 0;
+    font-weight: 500;
+}
+
+.year {
+    color: #777;
+    font-size: 0.9rem;
+    margin: 5px 0 20px 0;
+}
+
+/* Link Styling */
+.links {
+    margin-top: 15px;
+}
+
+#email-link { 
+    display: inline-block;
+    background-color: #4b0082;
+    color: white; 
+    text-decoration: none; 
+    font-weight: bold; 
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    width: 80%;
+    transition: background-color 0.2s;
+}
+
+#email-link:hover {
+    background-color: #310055;
+}
+
+.social-link {
+    color: #4b0082;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.social-link:hover { 
+    text-decoration: underline; 
+}

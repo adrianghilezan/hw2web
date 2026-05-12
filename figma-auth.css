@@ -1,0 +1,137 @@
+
+.split-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 60vh;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(75, 0, 130, 0.1);
+}
+
+.panel {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.visual-panel {
+    background: linear-gradient(135deg, #1e0033 0%, #4b0082 100%);
+    color: #ffffff;
+    text-align: center;
+}
+
+.visual-content h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.visual-content p {
+    color: #e1bee7;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.auth-logo {
+    max-width: 150px;
+    margin: 0 auto;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.form-panel {
+    background-color: #ffffff;
+}
+
+.form-container {
+    max-width: 360px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.form-container h2 {
+    color: #4b0082;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.form-container p {
+    color: #666666;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+/* Input Fields */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #4b0082;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #cccccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.input-group input:focus {
+    border-color: #4b0082;
+    outline: none;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #4b0082;
+    color: #ffffff;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #310055;
+}
+
+.helper-text {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.helper-text a {
+    color: #4b0082;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.helper-text a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+    .split-container {
+        flex-direction: row;
+        max-width: 900px;
+    }
+    .panel {
+        width: 50%;
+    }
+}
